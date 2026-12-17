@@ -1,0 +1,7 @@
+# OwlQi
+
+OwlQi is a browser extension that translates academic text — web pages, PDFs, copied text and whole
+articles — with the AI model of your choice. Formulas, citations and Markdown stay intact.
+
+- [Privacy policy](privacy.html)
+- Contact: [your contact email]
