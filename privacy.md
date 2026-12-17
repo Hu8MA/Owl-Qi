@@ -60,4 +60,5 @@ If this policy changes, the new version will be published at this address with a
 
 ## Contact
 
-Questions about this policy: [your contact email]
+Questions about this policy: **hussein.mahdifa@gmail.com**
+
