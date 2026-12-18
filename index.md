@@ -5,3 +5,4 @@ articles — with the AI model of your choice. Formulas, citations and Markdown 
 
 - [Privacy policy](privacy.html)
 - Contact: hussein.mahdifa@gmail.com
+- OwlQi on Chrome Web Store  : https://chromewebstore.google.com/detail/ancidbbdgemnmijdgflgijcekdbedili 
